@@ -20,7 +20,7 @@
 
 ---
 
-#🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <h4><sub>💻 Programming Languages</sub></h4>
 
@@ -29,7 +29,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 </sub>
 
-#🌐 Web Development
+## 🌐 Web Development
 
 <sub>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -45,7 +45,7 @@
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white"/>
 </sub>
 
-3⚙️ Tools & Platforms
+## ⚙️ Tools & Platforms
 
 <sub>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -56,7 +56,7 @@
 
 ---
 
-#📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -69,7 +69,7 @@
 </div>
 
 ---
-#🧩 Coding Profiles
+## 🧩 Coding Profiles
 
 
 
@@ -85,7 +85,7 @@
 
 ---
 
-#📬 Connect With Me
+## 📬 Connect With Me
 
 
 <a href="https://www.linkedin.com/in/priya-more-8220aa32a/">
