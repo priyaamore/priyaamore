@@ -72,7 +72,7 @@
 
 <h3><sub>🧩 Coding Profiles</sub></h3>
 
-<div align="center">
+
 
 <a href="https://leetcode.com/u/priya-more/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
@@ -82,13 +82,12 @@
 <img src="https://img.shields.io/badge/CodeChef-964B00?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
-</div>
+
 
 ---
 
 <h3><sub>📬 Connect With Me</sub></h3>
 
-<div align="center">
 
 <a href="https://www.linkedin.com/in/priya-more-8220aa32a/">
 <img src="https://img.icons8.com/color/40/linkedin.png" alt="LinkedIn"/>
@@ -98,11 +97,11 @@
 <img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email"/>
 </a>
 
-</div>
 
-<div align="center">
+
+
 <sub>⭐ Thanks for visiting my profile! Let's connect, collaborate and build something amazing together.</sub>
-</div>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA984,30:F5B995,60:F9D0B8,100:FFE8D8&height=120&section=footer&animation=fadeIn"/>
 
