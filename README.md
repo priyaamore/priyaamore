@@ -1,4 +1,18 @@
-# Hi there 👋I'm Priya More
+
+<h1 align="center">💜 PRIYA MORE</h1>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:7E22CE,100:C084FC&height=180&section=header&text=Turning%20Ideas%20Into%20Code&fontSize=28&fontColor=FFFFFF&animation=fadeIn"/>
+</p>
+
+<h3 align="center">
+  👩‍💻 Developer | 🎯 Learner | 🚀 Dreamer
+</h3>
+
+<p align="center">
+  Building • Learning • Exploring
+</p>
+
 ## 🚀 About Me
 - 🎓 Third-year Computer Engineering student at  (NMIET)..
 - 🌱 Learning **DSA in JAVA**, **Full Stack Web Development** (MERN).
