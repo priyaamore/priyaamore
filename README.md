@@ -1,21 +1,16 @@
-<!-- ✨ PURPLE NEON GITHUB PROFILE ✨ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103D,50:6B21A8,100:C084FC&height=200&section=header&text=PRIYA%20MORE&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20Into%20Code&descAlignY=60&descSize=18"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Developer+%7C+Learner+%7C+Problem+Solver;Welcome+to+my+GitHub+Profile!"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09001A,20:30105E,50:7E22CE,80:A855F7,100:E9D5FF&height=220&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20My%20Universe&descSize=20&descAlignY=60"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=9333EA&style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Dream+Big+%E2%9C%A8+Code+Bigger;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile!"/>
+
+<br/>
+
+<h3>🌌 Dream • Code • Create • Repeat 💜</h3>
 
 </div>
-
----
-
-
-
 
 ## 🚀 About Me
 - 🎓 Third-year Computer Engineering student at  (NMIET)..
