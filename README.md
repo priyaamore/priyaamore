@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0800,30:9A3412,60:F97316,100:FDBA74&height=220&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=FFFFFF&animation=fadeIn&desc=Welcome%20To%20My%20Coding%20World&descSize=18&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:160700,40:9A3412,100:FF6B00&height=230&section=header&text=PRIYA%20MORE&fontSize=60&fontColor=FFFFFF&stroke=FB923C&strokeWidth=2&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FDBA74&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Dream+Big+%F0%9F%A7%A1+Code+Bigger;Turning+Ideas+Into+Reality"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FF9D42&center=true&vCenter=true&width=550&lines=Hello%2C+World!;Developer+%7C+Learner+%7C+Creator;Building+Something+Amazing"/>
 
 </div>
 
