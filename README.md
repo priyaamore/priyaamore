@@ -1,47 +1,14 @@
 
-
-<h1 align="center">✨ Priya More ✨</h1>
-
-<h3 align="center">
-  💜 Aspiring Software Developer
-</h3>
-
----
-
-### 🌷 About Me
-
-- 🎓 Computer Science Student
-- 💻 Interested in Software Development
-- 🌱 Learning DSA and Web Development
-- 🚀 Building creative projects
-
-### 🛠️ Tech Stack
+<h1 align="center">Hello, I'm Priya! 💜</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,mongodb,git,github"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=23&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Java+%7C+React+%7C+JavaScript;Always+Learning+Something+New"/>
 </p>
-
-### 🚀 Featured Projects
-
-- ⚡ WattWise – Electricity Bill Prediction
-- 🏭 Smart Governance – Coal Mine Monitoring
-
-### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple"/>
+  🌸 Code • Create • Grow 🌸
 </p>
 
-### 💌 Connect With Me
-
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="YOUR_GITHUB_URL">GitHub</a>
-</p>
-
-<h3 align="center">
-  ✨ Keep Coding, Keep Growing! 💜
-</h3>
 
 
 ## 🚀 About Me
