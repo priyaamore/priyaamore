@@ -1,19 +1,11 @@
+
 <div align="center">
 
-<!-- PURPLE AURORA ANIMATED BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:12051F,50:581C87,100:C084FC&height=200&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=FFFFFF&animation=twinkling&desc=Exploring%20The%20World%20Of%20Technology&descSize=16&descAlignY=70"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0221,30:4C1D95,60:9333EA,100:E879F9&height=230&section=header&text=PRIYA%20MORE&fontSize=60&fontColor=FFFFFF&animation=fadeIn&stroke=C084FC&strokeWidth=2"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&pause=1200&color=E9D5FF&center=true&vCenter=true&width=550&lines=Code+%E2%9C%A8+Create+%E2%9C%A8+Innovate;Software+Developer+In+Progress;Learning+Something+New+Every+Day"/>
 
-<!-- ANIMATED INTRO -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=1000&color=D8B4FE&center=true&vCenter=true&width=600&height=60&lines=Hello%2C+World!+%F0%9F%91%8B;Aspiring+Software+Developer;Building+Dreams+With+Code;Welcome+To+My+Universe+%F0%9F%92%9C"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Developer-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Always_Learning-C084FC?style=for-the-badge&logo=bookstack&logoColor=white"/>
-
-<br/><br/>
+</div>
 
 ### ✦ Dream Big • Code Bigger • Shine Brighter ✦
 
