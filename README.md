@@ -63,7 +63,7 @@
 </div>
 
 
-<p><strong>🧩 Coding Profiles</strong></p>
+## 🧩 Coding Profiles
 
 <div align="left">
 <a href="https://leetcode.com/u/priya-more/">
@@ -76,7 +76,7 @@
 
 <br/>
 
-<p><strong>📬 Connect With Me</strong></p>
+## 📬 Connect With Me
 
 <div align="left">
 <a href="https://www.linkedin.com/in/priya-more-8220aa32a/">
