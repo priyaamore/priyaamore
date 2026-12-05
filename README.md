@@ -7,20 +7,20 @@
 
 </div>
 
-<h3><sub>🚀 About Me</sub></h3>
 
-<sub>
+## 🚀 About Me
 
 - 🎓 Third-year Computer Engineering student at NMIET.
 - 🌱 Learning **DSA in Java** and **Full Stack Web Development (MERN)**.
 - 🧩 DSA & Problem-Solving Enthusiast.
 - 🚀 Interested in Open Source & Hackathons.
 
-</sub>
+---
+
 
 ---
 
-<h3><sub>🛠️ Tech Stack</sub></h3>
+#🛠️ Tech Stack
 
 <h4><sub>💻 Programming Languages</sub></h4>
 
@@ -29,7 +29,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 </sub>
 
-<h4><sub>🌐 Web Development</sub></h4>
+#🌐 Web Development
 
 <sub>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -45,7 +45,7 @@
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white"/>
 </sub>
 
-<h4><sub>⚙️ Tools & Platforms</sub></h4>
+3⚙️ Tools & Platforms
 
 <sub>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
@@ -56,7 +56,7 @@
 
 ---
 
-<h3><sub>📊 GitHub Stats</sub></h3>
+#📊 GitHub Stats
 
 <div align="center">
 
@@ -69,8 +69,7 @@
 </div>
 
 ---
-
-<h3><sub>🧩 Coding Profiles</sub></h3>
+#🧩 Coding Profiles
 
 
 
@@ -86,7 +85,7 @@
 
 ---
 
-<h3><sub>📬 Connect With Me</sub></h3>
+#📬 Connect With Me
 
 
 <a href="https://www.linkedin.com/in/priya-more-8220aa32a/">
@@ -100,7 +99,7 @@
 
 
 
-<sub>⭐ Thanks for visiting my profile! Let's connect, collaborate and build something amazing together.</sub>
+⭐ Thanks for visiting my profile! Let's connect, collaborate and build something amazing together.
 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA984,30:F5B995,60:F9D0B8,100:FFE8D8&height=120&section=footer&animation=fadeIn"/>
