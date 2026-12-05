@@ -8,17 +8,15 @@
 </div>
 
 
-## 🚀 About Me
+### 🚀 About Me
 
 - 🎓 Third-year Computer Engineering student at NMIET.
 - 🌱 Learning **DSA in Java** and **Full Stack Web Development (MERN)**.
 - 🧩 DSA & Problem-Solving Enthusiast.
 - 🚀 Interested in Open Source & Hackathons.
 
----
 
-
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 <h4><sub>💻 Programming Languages</sub></h4>
 
 <sub>
@@ -26,7 +24,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 </sub>
 
-## 🌐 Web Development
+### 🌐 Web Development
 
 <sub>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -51,7 +49,6 @@
 <img src="https://img.shields.io/badge/Convex-blue?style=flat-square&logo=convex&logoColor=white"/>
 </sub>
 
----
 
 ## 📊 GitHub Stats
 
@@ -65,7 +62,7 @@
 
 </div>
 
----
+
 ## 🧩 Coding Profiles
 
 <a href="https://leetcode.com/u/priya-more/">
@@ -77,7 +74,7 @@
 </a>
 
 
----
+
 
 ## 📬 Connect With Me
 
