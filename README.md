@@ -1,5 +1,5 @@
 
-<h1 align="center">🌷 Priya More 🌷</h1>
+<h1 align="center">Priya More </h1>
 
 <h3 align="center">
   A little creativity, a lot of coding 💜
