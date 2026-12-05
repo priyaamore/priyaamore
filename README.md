@@ -96,7 +96,7 @@
 
 </div>
 <div align="center">
-<sub>⭐ Thanks for visiting my profile! Let's connect and build together.</sub>
+<b>⭐ Thanks for visiting my profile! Let's connect and build together.</b>
 </div>
 
 
