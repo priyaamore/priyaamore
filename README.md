@@ -1,12 +1,12 @@
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:160700,40:9A3412,100:FF6B00&height=230&section=header&text=PRIYA%20MORE&fontSize=60&fontColor=FFFFFF&stroke=FB923C&strokeWidth=2&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF1E6,50:FDBA74,100:EA580C&height=190&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=7C2D12&animation=fadeIn&desc=Code%20Create%20Grow&descSize=18&descAlignY=70"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FF9D42&center=true&vCenter=true&width=550&lines=Hello%2C+World!;Developer+%7C+Learner+%7C+Creator;Building+Something+Amazing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=21&pause=1000&color=EA580C&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Always+Learning+Something+New;Welcome+To+My+Profile"/>
 
 </div>
-
 ### ✦ Dream Big • Code Bigger • Shine Brighter ✦
 
 </div>
