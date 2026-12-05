@@ -1,15 +1,16 @@
-<h1 align="center">💜 PRIYA MORE</h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:7E22CE,100:C084FC&height=180&section=header&text=Turning%20Ideas%20Into%20Code&fontSize=28&fontColor=FFFFFF&animation=fadeIn"/>
-</p>
+<h1 align="center">🌸 Hello, I'm Priya!</h1>
 
 <h3 align="center">
-  👩‍💻 Developer | 🎯 Learner | 🚀 Dreamer
+  Welcome to my coding world 💜
 </h3>
 
 <p align="center">
-  Building • Learning • Exploring
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Passionate+Learner;Turning+Ideas+Into+Code" />
+</p>
+
+<p align="center">
+  ✨ Code | Create | Grow ✨
 </p>
 
 ## 🚀 About Me
