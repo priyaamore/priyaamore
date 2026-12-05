@@ -1,10 +1,9 @@
 
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF1E6,50:FDBA74,100:EA580C&height=190&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=7C2D12&animation=fadeIn&desc=Code%20Create%20Grow&descSize=18&descAlignY=70"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF1E6,30:FFDAB9,60:FDBA8C,100:F4A582&height=220&section=header&text=PRIYA%20MORE&fontSize=55&fontColor=000000&animation=fadeIn&desc=Welcome%20To%20My%20Coding%20World&descSize=18&descColor=5C4033&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=21&pause=1000&color=EA580C&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Always+Learning+Something+New;Welcome+To+My+Profile"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C07856&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Dream+Big+%F0%9F%A7%A1+Code+Bigger;Turning+Ideas+Into+Reality"/>
 
 </div>
 ### ✦ Dream Big • Code Bigger • Shine Brighter ✦
