@@ -94,8 +94,6 @@
 
 
 ⭐ Thanks for visiting my profile! Let's connect, collaborate and build something amazing together.
-
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA984,30:F5B995,60:F9D0B8,100:FFE8D8&height=120&section=footer&animation=fadeIn"/>
 
 </div>
