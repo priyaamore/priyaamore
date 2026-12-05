@@ -18,9 +18,7 @@
 ---
 
 
-
 ## 🛠️ Tech Stack
-
 <h4><sub>💻 Programming Languages</sub></h4>
 
 <sub>
