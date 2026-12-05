@@ -50,11 +50,11 @@
 </sub>
 
 
-## 📊 GitHub Stats
+## 📊 GitHub Status
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.shion.dev/api?username=priyaamore&theme=default&hide_border=true&include_all_commits=false&count_private=false"/>
+<img width="48%" src="https://github-readme-status.shion.dev/api?username=priyaamore&theme=default&hide_border=true&include_all_commits=false&count_private=false"/>
 
 <img width="48%" src="https://streak-stats.demolab.com/?user=priyaamore&theme=default&hide_border=true"/>
 
@@ -63,31 +63,31 @@
 </div>
 
 
-## 🧩 Coding Profiles
+<p><strong>🧩 Coding Profiles</strong></p>
 
+<div align="left">
 <a href="https://leetcode.com/u/priya-more/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-
 <a href="https://www.codechef.com/users/priyamore">
 <img src="https://img.shields.io/badge/CodeChef-964B00?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
+</div>
 
+<br/>
 
+<p><strong>📬 Connect With Me</strong></p>
 
-
-## 📬 Connect With Me
-
-
+<div align="left">
 <a href="https://www.linkedin.com/in/priya-more-8220aa32a/">
-<img src="https://img.icons8.com/color/40/linkedin.png" alt="LinkedIn"/>
+<img src="https://img.icons8.com/color/40/linkedin.png"/>
 </a>
-
-
 <a href="mailto:priyamore8446@gmail.com">
-<img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email"/>
+<img src="https://img.icons8.com/color/40/gmail-new.png"/>
 </a>
+</div>
 
+<br/>
 
 
 
@@ -95,6 +95,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEA984,30:F5B995,60:F9D0B8,100:FFE8D8&height=120&section=footer&animation=fadeIn"/>
 
 </div>
-<b>⭐ Thanks for visiting my profile! Let's connect, collaborate and build something amazing together.</b>
+<div align="center">
+<sub>⭐ Thanks for visiting my profile! Let's connect and build together.</sub>
+</div>
 
 
