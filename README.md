@@ -1,13 +1,11 @@
 
-<h1 align="center">Hello, I'm Priya! 💜</h1>
+<h1 align="center">🌌 Hello, I'm Priya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=23&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Java+%7C+React+%7C+JavaScript;Always+Learning+Something+New"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=BF7FFF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Aspiring+Software+Developer;Turning+Ideas+Into+Reality"/>
 </p>
 
-<p align="center">
-  🌸 Code • Create • Grow 🌸
-</p>
+<h3 align="center">✨ Exploring the universe of code ✨</h3>
 
 
 
