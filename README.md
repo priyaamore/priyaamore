@@ -6,7 +6,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B87555&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Dream+Big+%F0%9F%A7%A1+Code+Bigger;Turning+Ideas+Into+Reality"/>
 
 </div>
-### ✦ Dream Big • Code Bigger • Shine Brighter ✦
 
 </div>
 
