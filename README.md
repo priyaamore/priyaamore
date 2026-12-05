@@ -1,17 +1,18 @@
+<!-- ✨ PURPLE NEON GITHUB PROFILE ✨ -->
 
-<h1 align="center">Priya More </h1>
+<div align="center">
 
-<h3 align="center">
-  A little creativity, a lot of coding 💜
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A103D,50:6B21A8,100:C084FC&height=200&section=header&text=PRIYA%20MORE&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20Into%20Code&descAlignY=60&descSize=18"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,100:9333EA&height=130&section=header&text=Hello%20World!&fontColor=4C1D95&fontSize=35"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Developer+%7C+Learner+%7C+Problem+Solver;Welcome+to+my+GitHub+Profile!"/>
 
-<p align="center">
-  🌸 Learn | Build | Repeat 🌸
-</p>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=9333EA&style=for-the-badge"/>
+
+</div>
+
+---
 
 
 
